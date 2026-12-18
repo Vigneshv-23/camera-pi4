@@ -1,6 +1,6 @@
 # Experiment 6: Real-Time Image Processing and Object Detection Using DroidCam and Raspberry Pi 4
-## Name: DEVA ABISHEK P
-## Reg No: 212223110008
+## Name: VIGNESH V
+## Reg No: 212223110062
 The three sub-experiments are:
 
 a. Grayscale Image Conversion – Convert the live camera video into grayscale images.
